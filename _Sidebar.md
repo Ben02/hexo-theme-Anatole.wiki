@@ -1,3 +1,23 @@
-## 中文文档
+## [中文文档](https://github.com/Ben02/hexo-theme-Anatole/wiki)
 
-1. [安装主题和必要插件](https://github.com/Ben02/hexo-theme-Anatole/wiki/%E5%AE%89%E8%A3%85%E4%B8%BB%E9%A2%98%E5%92%8C%E5%BF%85%E8%A6%81%E6%8F%92%E4%BB%B6)
+### 初始配置
+
+* [安装主题和必要插件](https://github.com/Ben02/hexo-theme-Anatole/wiki/Installation)
+* [设定博客信息](https://github.com/Ben02/hexo-theme-Anatole/wiki/Information-Setting)
+* [设定社交账户](https://github.com/Ben02/hexo-theme-Anatole/wiki/Social-Accounts)
+* [设定评论框](https://github.com/Ben02/hexo-theme-Anatole/wiki/Comment-Setting)
+* [自定义顶部导航](https://github.com/Ben02/hexo-theme-Anatole/wiki/Navbar-Setting)
+
+### 进阶使用
+
+* [自定义文章摘要](https://github.com/Ben02/hexo-theme-Anatole/wiki/Index-Description)
+* [自定义文章 Meta 描述](https://github.com/Ben02/hexo-theme-Anatole/wiki/Meta-Description)
+* [关闭某文章的评论](https://github.com/Ben02/hexo-theme-Anatole/wiki/Disable-Comments)
+* [一个提示框](https://github.com/Ben02/hexo-theme-Anatole/wiki/Danger-Block)
+* [多语言支持](https://github.com/Ben02/hexo-theme-Anatole/wiki/Multi-Language)
+
+### 相关资讯
+
+* [更新日志](https://github.com/Ben02/hexo-theme-Anatole/wiki/Changelog)
+* [反馈问题](https://github.com/Ben02/hexo-theme-Anatole/wiki/Bug-Report)
+* [附录](https://github.com/Ben02/hexo-theme-Anatole/wiki/Appendix)
