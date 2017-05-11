@@ -2,11 +2,11 @@
 
 Here are two ways to install the theme. 
 
-Notice: You should enable the theme after installation, which means editing the `_config.yml` in blog root, finding `theme: ` then changing it to `theme: anatole`.
+Notice: You should enable the theme after installation, which means editing the `_config.yml` in blog root, finding `theme: ` and changing it into `theme: anatole`.
 
 ### Using Zip (For Stable Ver.)
 
-Click in [Release](https://github.com/Ben02/hexo-theme-Anatole/releases), download `Source code (zip)`, unzip it in `/themes` of your blog root, rename the folder `hexo-theme-Anatole-1.*` to `anatole`. Steps to update are similar to them above, remember that you should keep your modification on your own.
+Click [Release](https://github.com/Ben02/hexo-theme-Anatole/releases), download `Source code (zip)`, unzip it in `/themes` of your blog root, rename the folder `hexo-theme-Anatole-1.*` to `anatole`. Steps to update are similar to them above, remember that you should keep your modification on your own.
 
 ### Git Clone (For Beta Ver.)
 
