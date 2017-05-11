@@ -24,4 +24,4 @@ If there is no `desc` property or value, hexo-theme-Anatole will use the first 1
 
 请不要将此与自定义摘要功能弄混。
 
-Don`t be stupidly see meta description as index description.
+Don't be stupidly see meta description as index description.
