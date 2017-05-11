@@ -1,4 +1,4 @@
-## English Wiki
+# English Wiki
 
 ### Setup
 
@@ -22,7 +22,7 @@
 * [Bug Report](https://github.com/Ben02/hexo-theme-Anatole/wiki/Bug-Report)
 * [Appendix](https://github.com/Ben02/hexo-theme-Anatole/wiki/Appendix)
 
-## 中文文档
+# 中文文档
 
 ### 初始配置
 
