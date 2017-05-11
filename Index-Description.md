@@ -16,4 +16,4 @@ summary: もっと槙さんにぼんやり金少し説明にえた自分大し�
 
 如果只是想控制每篇文章输出比 160 更多或更少的字符，只需编辑 `/layout/mixins.jade`，找到 `p!= truncate(strip_html(summary), {length: 160})`，修改 `160`。
 
-To change the length, you can edit /layout/mixins.jade, find p!= truncate(strip_html(summary), {length: 160}) then change the number 160.
+To change the length, you can edit `/layout/mixins.jade`, find `p!= truncate(strip_html(summary), {length: 160})` then change the number `160`.
