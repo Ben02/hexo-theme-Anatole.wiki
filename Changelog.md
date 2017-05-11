@@ -13,3 +13,17 @@
 * 修复标签归档、分类归档不显示翻页按钮的问题 [#12](https://github.com/Ben02/hexo-theme-Anatole/issues/12)
 * 归档页面增加分页功能 
 * 新增示例配置，删除 _config.yml [#10](https://github.com/Ben02/hexo-theme-Anatole/issues/10)
+
+* Fix style error when including Gist. [#1](https://github.com/Ben02/hexo-theme-Anatole/issues/1)
+* Fix a bug that not displaying comments link when using Disqus.
+* Delete a css link to ds-embed.css. [#2](https://github.com/Ben02/hexo-theme-Anatole/issues/2)
+* Break the long words in index.
+* Keep some HTML characters' output in index.
+* Add index description. [#5](https://github.com/Ben02/hexo-theme-Anatole/pull/5)
+* Add danger block.
+* Add Facebook and GitHub. [#9](https://github.com/Ben02/hexo-theme-Anatole/pull/9)
+* Add 163Gentie. [#7](https://github.com/Ben02/hexo-theme-Anatole/issues/7)
+* Add disable comment. [#11](https://github.com/Ben02/hexo-theme-Anatole/pull/11)
+* Show page nav in tags, category archives. [#12](https://github.com/Ben02/hexo-theme-Anatole/issues/12)
+* Add page nav in archives. 
+* Add _config.sample.yml, delete _config.yml. [#10](https://github.com/Ben02/hexo-theme-Anatole/issues/10)
