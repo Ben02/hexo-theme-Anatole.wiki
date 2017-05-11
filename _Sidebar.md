@@ -1,27 +1,3 @@
-# English Wiki
-
-### Setup
-
-* [Installation](https://github.com/Ben02/hexo-theme-Anatole/wiki/Installation)
-* [Information Setting](https://github.com/Ben02/hexo-theme-Anatole/wiki/Information-Setting)
-* [Social Accounts](https://github.com/Ben02/hexo-theme-Anatole/wiki/Social-Accounts)
-* [Comment Setting](https://github.com/Ben02/hexo-theme-Anatole/wiki/Comment-Setting)
-* [Navbar Customization](https://github.com/Ben02/hexo-theme-Anatole/wiki/Navbar-Setting)
-
-### Usage
-
-* [Index Description](https://github.com/Ben02/hexo-theme-Anatole/wiki/Index-Description)
-* [Meta Description](https://github.com/Ben02/hexo-theme-Anatole/wiki/Meta-Description)
-* [Disable Comments](https://github.com/Ben02/hexo-theme-Anatole/wiki/Disable-Comments)
-* [Danger Block](https://github.com/Ben02/hexo-theme-Anatole/wiki/Danger-Block)
-* [Multi Language](https://github.com/Ben02/hexo-theme-Anatole/wiki/Multi-Language)
-
-### More
-
-* [Changelog](https://github.com/Ben02/hexo-theme-Anatole/wiki/Changelog)
-* [Bug Report](https://github.com/Ben02/hexo-theme-Anatole/wiki/Bug-Report)
-* [Appendix](https://github.com/Ben02/hexo-theme-Anatole/wiki/Appendix)
-
 # 中文文档
 
 ### 初始配置
@@ -45,3 +21,27 @@
 * [更新日志](https://github.com/Ben02/hexo-theme-Anatole/wiki/Changelog)
 * [反馈问题](https://github.com/Ben02/hexo-theme-Anatole/wiki/Bug-Report)
 * [附录](https://github.com/Ben02/hexo-theme-Anatole/wiki/Appendix)
+
+# English Wiki
+
+### Setup
+
+* [Installation](https://github.com/Ben02/hexo-theme-Anatole/wiki/Installation)
+* [Information Setting](https://github.com/Ben02/hexo-theme-Anatole/wiki/Information-Setting)
+* [Social Accounts](https://github.com/Ben02/hexo-theme-Anatole/wiki/Social-Accounts)
+* [Comment Setting](https://github.com/Ben02/hexo-theme-Anatole/wiki/Comment-Setting)
+* [Navbar Customization](https://github.com/Ben02/hexo-theme-Anatole/wiki/Navbar-Setting)
+
+### Usage
+
+* [Index Description](https://github.com/Ben02/hexo-theme-Anatole/wiki/Index-Description)
+* [Meta Description](https://github.com/Ben02/hexo-theme-Anatole/wiki/Meta-Description)
+* [Disable Comments](https://github.com/Ben02/hexo-theme-Anatole/wiki/Disable-Comments)
+* [Danger Block](https://github.com/Ben02/hexo-theme-Anatole/wiki/Danger-Block)
+* [Multi Language](https://github.com/Ben02/hexo-theme-Anatole/wiki/Multi-Language)
+
+### More
+
+* [Changelog](https://github.com/Ben02/hexo-theme-Anatole/wiki/Changelog)
+* [Bug Report](https://github.com/Ben02/hexo-theme-Anatole/wiki/Bug-Report)
+* [Appendix](https://github.com/Ben02/hexo-theme-Anatole/wiki/Appendix)
