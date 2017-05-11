@@ -14,6 +14,8 @@
 * 归档页面增加分页功能 
 * 新增示例配置，删除 _config.yml [#10](https://github.com/Ben02/hexo-theme-Anatole/issues/10)
 
+***
+
 * Fix style error when including Gist. [#1](https://github.com/Ben02/hexo-theme-Anatole/issues/1)
 * Fix a bug that not displaying comments link when using Disqus.
 * Delete a css link to ds-embed.css. [#2](https://github.com/Ben02/hexo-theme-Anatole/issues/2)
