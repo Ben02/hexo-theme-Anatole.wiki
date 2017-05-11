@@ -1,4 +1,4 @@
-# v1.0
+# v1.0.0
 
 * 修复引入 Gist 时的样式冲突 [#1](https://github.com/Ben02/hexo-theme-Anatole/issues/1)
 * 修复使用 Disqus 时不显示评论链接的问题
