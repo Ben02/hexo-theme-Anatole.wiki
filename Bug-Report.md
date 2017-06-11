@@ -14,7 +14,7 @@ Questions about Hexo installation and setting will not be replied, because Hexo 
 
 如果你在主题的使用中发现了什么问题，欢迎在本仓库中提出 issue。
 
-主题有偿修改的**委托**事宜请发邮件到 ben#munen.cc （将 # 换成 @）。
+主题有偿修改的**委托**事宜请发邮件到 contact#benwong.cn （将 # 换成 @）。
 
 
 
