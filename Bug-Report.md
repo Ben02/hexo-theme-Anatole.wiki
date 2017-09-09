@@ -1,14 +1,19 @@
+An acknowledged bug: there is something wrong with hexo-renderer-jade when you are using MacOS. I'm sorry that you should change a system, but the bug may be fixed one day.
+
+
 You are welcomed to make a pull request after finishing some new features.
 
 You are also welcomed to raise issue when you encounter some bugs in the theme.
 
-Commision email: ben#munen.cc (replace # by @)
+Commision email: contact#benwong.cn (replace # by @)
 
 
 
 Questions about Hexo installation and setting will not be replied, because Hexo Wiki can helps.
 
 ***
+一个已知的 Bug： MacOS 下使用插件 hexo-renderer-jade 会出问题。很遗憾你只能暂时更换操作环境，不过我会尽量修复这个问题的。
+
 
 如果你对本主题**在功能上**有什么新的改善，欢迎提 pull request。
 
@@ -20,5 +25,3 @@ Questions about Hexo installation and setting will not be replied, because Hexo 
 
 
 涉及 Hexo 博客的搭建、设置、主题函数等问题，请看 Hexo 官方文档。
-
-与主题功能、样式无关的问题**恕不回复**，若急切寻求解答，欢迎 [微博问答](http://m.weibo.cn/u/1701952303) （点击 `向 Ta 提问` 即可）。
