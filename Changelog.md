@@ -1,3 +1,18 @@
+# v1.1.0
+* 兼容 Pug，使用 hexo-render-pug 生成内容 [#18](https://github.com/Ben02/hexo-theme-Anatole/issues/18) [#21](https://github.com/Ben02/hexo-theme-Anatole/issues/21)
+* 弃用 hexo-renderer-jade，由此修复了 MacOS 无法生成博客的问题
+* 新增巴西葡萄牙语的支持 [#26](https://github.com/Ben02/hexo-theme-Anatole/pull/26)
+* 新增对 Valine 的支持 [#25](https://github.com/Ben02/hexo-theme-Anatole/pull/25)
+* 新增对友言的支持 [#20](https://github.com/Ben02/hexo-theme-Anatole/pull/20)
+
+***
+
+* Add Pug support, now uses hexo-render-pug [#18](https://github.com/Ben02/hexo-theme-Anatole/issues/18) [#21](https://github.com/Ben02/hexo-theme-Anatole/issues/21)
+* No more uses hexo-renderer-jade, so that MacOS users can use my theme
+* Add Brazilian Portuguese support [#26](https://github.com/Ben02/hexo-theme-Anatole/pull/26)
+* Add Valine support [#25](https://github.com/Ben02/hexo-theme-Anatole/pull/25)
+* Add Youyan support [#20](https://github.com/Ben02/hexo-theme-Anatole/pull/20)
+
 # v1.0.0
 
 * 修复引入 Gist 时的样式冲突 [#1](https://github.com/Ben02/hexo-theme-Anatole/issues/1)
