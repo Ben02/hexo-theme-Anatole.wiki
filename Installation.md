@@ -26,7 +26,7 @@ git pull
 ## Required Plugins
 
 ```bash
-npm install --save hexo-renderer-jade hexo-generator-archive
+npm install --save hexo-render-pug hexo-generator-archive hexo-generator-tag hexo-generator-index hexo-generator-category
 ```
 
 Edit `_config.yml` in your blog root, add (If some lines similar are in, please change them.)
@@ -71,7 +71,7 @@ git pull
 ## 安装和配置必要插件
 
 ```bash
-npm install --save hexo-renderer-jade hexo-generator-archive
+npm install --save hexo-render-pug hexo-generator-archive hexo-generator-tag hexo-generator-index hexo-generator-category
 ```
 
 编辑 Hexo 部署目录内的 `_config.yml`，新增以下条目（若已有类似条目请自行修改）：
