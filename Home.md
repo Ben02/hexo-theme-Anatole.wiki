@@ -8,6 +8,6 @@ I am convinced that a basic rule to coordinate a theme is to respect the origina
 
 [示例页面 / DEMO](https://ben02.coding.me/anatole/)
 
-![](http://labcdn.qiniudn.com/anatole/QQ%E6%88%AA%E5%9B%BE20170113193419.png)
+![](https://i.loli.net/2018/10/08/5bbb657a0fc16.png)
 
-![](http://labcdn.qiniudn.com/anatole/QQ%E6%88%AA%E5%9B%BE20170114145625.png)
+![](https://i.loli.net/2018/10/08/5bbb6579cceeb.png)
