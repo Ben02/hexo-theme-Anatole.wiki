@@ -12,4 +12,4 @@ A danger block from hexo-theme-Apollo.
 
 It looks like:
 
-![](http://labcdn.qiniudn.com/anatole/QQ%E6%88%AA%E5%9B%BE20170114141008.png)
+![](https://i.loli.net/2018/10/08/5bbb65cae2deb.png)
